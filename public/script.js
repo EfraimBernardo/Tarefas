@@ -26,8 +26,6 @@ document.getElementById("formulario").addEventListener("submit", async function 
     carregarTarefas();
 });
 
-
-
 // Função para carregar os Contactos da BD
 async function carregarTarefas() {
     const res = await fetch("http://localhost:8000/enviar");
@@ -71,10 +69,10 @@ filtro.addEventListener("keyup", function () {
     const filter = filtro.value.toLowerCase();
 
     for (let i = 0; i < linhas.length; i++) {
-        const coluna = linhas[i].getElementsByTagName("h3")[0];
+        const h3 = linhas[i].getElementsByTagName("h3")[0];
 
-        if (coluna) {
-            const texto = coluna.textContent.toLowerCase();
+        if (h3) {
+            const texto = h3.textContent.toLowerCase();
 
             linhas[i].style.display =
                 texto.includes(filter) ? "" : "none";

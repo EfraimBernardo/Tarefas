@@ -1,33 +1,33 @@
 <!DOCTYPE html>
 <html>
-    <header>
-        <title>Lista de Tarefas</title>
-        <meta charset="UTF-8">
-        <link rel="stylesheet" href="style.css">
-        <script src="script.js" defer></script>
-    </header>
-    
-    <body>
-        <main>
-            <div class="container">
-                <header>
-                    <h1>Lista de Tarefas</h1>
-                </header>
-                <div class="principal">
-                    <form id="formulario">
-                        <input type="text" placeholder="Título..." name="titulo" id="titulo">
-                        <input type="text" placeholder="Descrição..." name="descricao" id="descricao">
-                        <nav>
-                            <button>Add</button>
-                        </nav>
-                    </form>
-                </div>
-                <!-- Input do filtro das tarefas criadas -->
-                 <input type="text" id="filtro" placeholder="Filtar pelo título...">
-                <div class="tarefas">
-                    <ul id="works">
-                        <!-- Adicionando tarefas de testes... -->
-                        <li>
+<header>
+    <title>Lista de Tarefas</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</header>
+
+<body>
+    <main>
+        <div class="container">
+            <header>
+                <h1>Lista de Tarefas</h1>
+            </header>
+            <div class="principal">
+                <form id="formulario">
+                    <input type="text" placeholder="Título..." name="titulo" id="titulo">
+                    <input type="text" placeholder="Descrição..." name="descricao" id="descricao">
+                    <nav>
+                        <button>Add</button>
+                    </nav>
+                </form>
+            </div>
+            <!-- Input do filtro das tarefas criadas -->
+            <input type="text" id="filtro" placeholder="Filtar pelo título...">
+            <div class="tarefas">
+                <ul id="works">
+                    <!-- Adicionando tarefas de testes... -->
+                    <li>
                         <h3>QQQQb</h3>
                         <p>fff</p>
                         <p>
@@ -35,7 +35,7 @@
                             <button style="background: red;">Apagar</button>
                         </p>
                     </li>
-                        <li>
+                    <li>
                         <h3>oQQb</h3>
                         <p>fffoo</p>
                         <p>
@@ -43,11 +43,19 @@
                             <button style="background: red;">Apagar</button>
                         </p>
                     </li>
+                    <li>
+                        <h3>Mide</h3>
+                        <p>Podem vir</p>
+                        <p>
+                            <button style="background: #3480db;">Editar</button>
+                            <button style="background: red;">Apagar</button>
+                        </p>
+                    </li>
                     <!-- Depois pode se apagar -->
-                    </ul>
-                </div>
+                </ul>
             </div>
-        </main>
-    </body>
+        </div>
+    </main>
+</body>
 
 </html>
